@@ -1,0 +1,94 @@
+.main {
+    justify-content: center;
+    align-items: center;
+    background: black;
+
+}
+
+
+.nav a {
+    display: inline-block;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin: 0 10px;
+    align-items: center;
+    color: white;
+    justify-content: space-evenly;
+    text-decoration: none;
+    /* color: white; */
+    position: relative;
+    left: 500px;
+
+
+}
+
+h1 {
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    padding-left: 300px;
+    font-size: 50px;
+    font-style: oblique;
+    font: bolder;
+    color: white;
+}
+
+.two {
+    color: rgb(243, 0, 142);
+}
+
+img {
+    border-radius: 5px;
+    width: 300px;
+}
+
+.main2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+span {
+    font-weight: lighter;
+}
+
+.three {
+    color: rgb(53, 179, 53);
+}
+
+.four {
+    color: orange;
+}
+
+.five {
+    font-weight: lighter;
+}
+
+.sec1 {
+    /* border: solid white 1px; */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sec2 {
+    /* border: solid white 1px; */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sec3 {
+    /* border: solid white 1px; */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sec4 {
+    /* border: solid white 1px; */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* .logo{
+    justify-content: center;
+    display: flex;
+} */
